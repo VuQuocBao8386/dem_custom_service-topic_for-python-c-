@@ -1,0 +1,8 @@
+{
+  "package_name": "custom_interface",
+  "non_idl_tuples": [
+    "/home/anhbaodz/Documents/ROS2_WorkSpace/src/custom_interface:msg/Num.msg",
+    "/home/anhbaodz/Documents/ROS2_WorkSpace/src/custom_interface:msg/Sphere.msg",
+    "/home/anhbaodz/Documents/ROS2_WorkSpace/src/custom_interface:srv/AddThreeInts.srv"
+  ]
+}

@@ -1,0 +1,6 @@
+[console_scripts]
+client = python_custom.service_client:main
+listener = python_custom.subscriber_member_function:main
+server = python_custom.service_server:main
+talker = python_custom.publisher_member_function:main
+
